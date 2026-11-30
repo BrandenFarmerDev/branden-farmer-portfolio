@@ -54,7 +54,7 @@ jobs:
 
       - name: Set up official CodeQL CLI
         id: codeql
-        uses: github/codeql-action/setup-codeql@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/setup-codeql@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
 
       - name: Test source scan and Access probe failure paths
         run: npm run test:source-scan && npm run test:access && npm run test:api-rate-config
